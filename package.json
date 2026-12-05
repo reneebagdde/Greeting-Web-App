@@ -1,0 +1,16 @@
+{
+  "name": "greeting-app",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "lint": "eslint src tests",
+    "test": "node --test",
+    "build": "esbuild src/app.js --bundle --minify --outfile=dist/app.js"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0"
+  }
+}
