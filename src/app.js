@@ -2,6 +2,8 @@
 // Generate a personalized greeting
 export function createGreeting(name) {
   const trimmedName = name.trim();
+   
+  var unused = 5; 
 
   if (!trimmedName) {
     return "Please enter your name.";
